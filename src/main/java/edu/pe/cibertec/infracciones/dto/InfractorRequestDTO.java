@@ -8,4 +8,4 @@ public class InfractorRequestDTO {
     private String nombre;
     private String apellido;
     private String email;
-}git init
+}
